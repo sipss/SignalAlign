@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SignalAlign Documentation</title>
+  <style>
+    :root {
+      --bg: #f6f7f9;
+      --panel: #ffffff;
+      --text: #1f2933;
+      --muted: #5f6b7a;
+      --accent: #1f6feb;
+      --border: #d8dee9;
+      --code-bg: #eef2f7;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    header {
+      background: var(--panel);
+      border-bottom: 1px solid var(--border);
+      padding: 2.5rem 2rem 2rem 2rem;
+    }
+
+    header h1 {
+      margin: 0 0 0.5rem 0;
+      font-size: 2.2rem;
+      letter-spacing: -0.03em;
+    }
+
+    header p {
+      margin: 0;
+      max-width: 850px;
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+
+    main {
+      max-width: 1100px;
+      margin: 2rem auto;
+      padding: 0 1.5rem 3rem 1.5rem;
+      display: grid;
+      grid-template-columns: minmax(0, 2fr) minmax(260px, 1fr);
+      gap: 1.5rem;
+    }
+
+    section, aside {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.5rem;
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+    }
+
+    h2 {
+      margin-top: 0;
+      font-size: 1.35rem;
+      letter-spacing: -0.02em;
+    }
+
+    h3 {
+      margin-bottom: 0.25rem;
+      font-size: 1.05rem;
+    }
+
+    .doc-list {
+      display: grid;
+      gap: 1rem;
+    }
+
+    .doc-card {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1rem;
+      background: #fbfcfd;
+    }
+
+    .doc-card h3 {
+      margin-top: 0;
+    }
+
+    .doc-card p {
+      margin: 0.3rem 0 0.8rem 0;
+      color: var(--muted);
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    code {
+      background: var(--code-bg);
+      padding: 0.15rem 0.35rem;
+      border-radius: 5px;
+      font-size: 0.95em;
+    }
+
+    pre {
+      background: var(--code-bg);
+      padding: 0.9rem;
+      border-radius: 8px;
+      overflow-x: auto;
+    }
+
+    ul {
+      padding-left: 1.2rem;
+    }
+
+    .quick-links li {
+      margin-bottom: 0.5rem;
+    }
+
+    footer {
+      max-width: 1100px;
+      margin: 0 auto 2rem auto;
+      padding: 0 1.5rem;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 850px) {
+      main {
+        grid-template-columns: 1fr;
+      }
+
+      header {
+        padding: 2rem 1.5rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>SignalAlign Documentation</h1>
+    <p>
+      SignalAlign is a MATLAB toolbox for robust chromatographic signal alignment
+      using constrained affine prewarping, cohort-wide selection of the NPTW
+      regularization parameter, regularized non-parametric time warping and
+      sample-level safety mechanisms.
+    </p>
+  </header>
+
+  <main>
+    <section>
+      <h2>Documentation</h2>
+      <p>
+        New users are encouraged to follow the order below. Experienced users
+        may go directly to the configuration, diagnostics or app documentation.
+      </p>
+
+      <div class="doc-list">
+
+        <article class="doc-card">
+          <h3>1. Getting started</h3>
+          <p>
+            First entry point for new users: package structure, minimal MATLAB
+            workflow, public API and the recommended complete example.
+          </p>
+          <a href="getting_started.html">Open getting started</a>
+        </article>
+
+
+        <article class="doc-card">
+          <h3>2. Pipeline overview</h3>
+          <p>
+            Practical description of the complete workflow, from reference and
+            fixed-anchor selection to cohort-wide lambda2 selection, NPTW,
+            identity competition and the Final accepted alignment.
+          </p>
+          <a href="pipeline_overview.html">Open pipeline overview</a>
+        </article>
+
+
+        <article class="doc-card">
+          <h3>3. Theoretical background</h3>
+          <p>
+            Conceptual and mathematical basis of SignalAlign, including affine
+            initialization, curvature-regularized NPTW, cohort-level regularization
+            selection and sample-level safety decisions.
+          </p>
+          <a href="theoretical_background.html">Open theoretical background</a>
+        </article>
+
+
+        <article class="doc-card">
+          <h3>4. Affine prewarp</h3>
+          <p>
+            Detailed explanation of reference selection, fixed reference anchors,
+            cohort-geometry ranking, slope constraints, identity safety and rescue.
+          </p>
+          <a href="affine_prewarp.html">Open affine prewarp</a>
+        </article>
+
+
+        <article class="doc-card">
+          <h3>5. Cohort-wide lambda2 selection</h3>
+          <p>
+            Explanation of the global regularization sweep, fixed activity ridges,
+            paired geometric comparisons, admissible candidates and conservative
+            ambiguity resolution.
+          </p>
+          <a href="lambda2_selection.html">Open lambda2 selection</a>
+        </article>
+
+
+        <article class="doc-card">
+          <h3>6. Configuration reference</h3>
+          <p>
+            Current configuration fields controlling preprocessing, reference and
+            anchor selection, affine prewarping, lambda2 selection, NPTW and final
+            safety mechanisms.
+          </p>
+          <a href="configuration_reference.html">Open configuration reference</a>
+        </article>
+
+
+        <article class="doc-card">
+          <h3>7. Examples and diagnostics</h3>
+          <p>
+            Guide to the complete script and Live Script workflows, numerical
+            summaries, convergence, affine retention, identity competition and
+            sample-level diagnostics.
+          </p>
+          <a href="examples_and_diagnostics.html">Open examples and diagnostics</a>
+        </article>
+
+
+        <article class="doc-card">
+          <h3>8. Visualization guide</h3>
+          <p>
+            Practical guide to the main figures, their interpretation, figure
+            registration, standard-script export and Live Script behaviour.
+          </p>
+          <a href="visualization_guide.html">Open visualization guide</a>
+        </article>
+
+
+        <article class="doc-card">
+          <h3>9. SignalAlign app</h3>
+          <p>
+            Guide to the graphical interface and its relationship with the same
+            pipeline, configuration and result structures used by MATLAB scripts.
+          </p>
+          <a href="signalalign_app.html">Open SignalAlign app</a>
+        </article>
+
+      </div>
+    </section>
+
+    <aside>
+      <h2>Quick start</h2>
+      <p>
+        In MATLAB, add the project folder to the path and run:
+      </p>
+
+      <pre><code>config = signalalign.defaultConfig();
+
+config.input_file = ...
+    'data/ric.csv';
+
+config.output_folder = ...
+    'results/my_run';
+
+out = signalalign.runTwoStageAlignment(config);
+saved = signalalign.saveAlignmentResults(out, config);</code></pre>
+
+      <h2>Current pipeline</h2>
+      <p>
+        SignalAlign uses one global lambda2 value selected from cohort geometry.
+        Temporal cross-validation, folds and calibration samples are not part of
+        the current pipeline.
+      </p>
+
+      <h2>Useful links</h2>
+      <ul class="quick-links">
+        <li><a href="../README.html">Project README</a></li>
+        <li><a href="../docs/">Markdown documentation</a></li>
+        <li><a href="../examples/">Examples folder</a></li>
+        <li><a href="../apps/">Apps folder</a></li>
+        <li><a href="https://github.com/sipss/SignalAlign">GitHub repository</a></li>
+      </ul>
+
+      <h2>Notes</h2>
+      <p>
+        This HTML documentation is generated from the Markdown sources in
+        <code>docs/</code>. Regenerate the HTML pages after editing the Markdown
+        files so that both formats remain synchronized.
+      </p>
+    </aside>
+  </main>
+
+  <footer>
+    <p>
+      SignalAlign documentation. Copyright © 2026 Universitat de Barcelona (UB),
+      Institut de Bioenginyeria de Catalunya (IBEC), and the SignalAlign authors.
+    </p>
+  </footer>
+</body>
+</html>
