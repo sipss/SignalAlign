@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use SignalAlign in your research, teaching, software, or derivative work, please cite the software and acknowledge the authors."
+title: "SignalAlign: a MATLAB toolbox for chromatographic signal alignment"
+type: software
+authors:
+  - family-names: "Fernández Romero"
+    given-names: "Luis"
+    affiliation: "Universitat de Barcelona (UB); Institut de Bioenginyeria de Catalunya (IBEC)"
+  - family-names: "Francès Paz"
+    given-names: "Adrià"
+    affiliation: "Universitat de Barcelona (UB)"
+  - family-names: "Pardo Martínez"
+    given-names: "Antonio"
+    affiliation: "Universitat de Barcelona (UB)"
+  - family-names: "Marco Colás"
+    given-names: "Santiago"
+    affiliation: "Institut de Bioenginyeria de Catalunya (IBEC); Universitat de Barcelona (UB)"
+repository-code: "https://github.com/sipss/SignalAlign"
+abstract: "SignalAlign is a MATLAB toolbox for robust chromatographic signal alignment using affine prewarping followed by regularized non-parametric time warping."
+keywords:
+  - "chromatographic alignment"
+  - "signal preprocessing"
+  - "affine prewarping"
+  - "non-parametric time warping"
+  - "MATLAB"
+license: "BSD-3-Clause"
+version: "0.1.0"
+date-released: "2026-07-09"
