@@ -35,7 +35,7 @@ Do not add `+signalalign` or its internal subfolders individually.
 config = signalalign.defaultConfig();
 
 config.input_file = fullfile( ...
-    'path', 'to', 'signal-align', 'data', 'ric1.csv');
+    'path', 'to', 'signal-align', 'data', 'ric.csv');
 
 config.output_folder = fullfile( ...
     'path', 'to', 'signal-align', 'results', 'my_run');
@@ -64,22 +64,22 @@ The `.mlx` version is a guided tutorial. It saves numerical results before plott
 ## Main user-facing functions
 
 ```matlab
-signalign.defaultConfig
-signalign.runTwoStageAlignment
-signalign.saveAlignmentResults
-signalign.loadMatrixCsv
+signalalign.defaultConfig
+signalalign.runTwoStageAlignment
+signalalign.saveAlignmentResults
+signalalign.loadMatrixCsv
 
-signalign.plotFinalAlignmentOverview
-signalign.plotMetricImprovement
-signalign.plotConvergenceSummary
-signalign.plotSampleAlignmentDiagnostics
-signalign.plotRejectedSamples
+signalalign.plotFinalAlignmentOverview
+signalalign.plotMetricImprovement
+signalalign.plotConvergenceSummary
+signalalign.plotSampleAlignmentDiagnostics
+signalalign.plotRejectedSamples
 ```
 
 Advanced diagnostics are available under:
 
 ```matlab
-signalign.diagnostics
+signalalign.diagnostics
 ```
 
 Lower-level functions in `+signalalign` support the pipeline but are not considered part of the stable public API.

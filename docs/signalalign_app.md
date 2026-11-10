@@ -5,7 +5,7 @@
 The SignalAlign app provides a graphical interface to the same pipeline implemented by:
 
 ```matlab
-signalign.runTwoStageAlignment
+signalalign.runTwoStageAlignment
 ```
 
 It is intended for interactive configuration, execution, visual inspection and export without requiring the user to write a complete script.
@@ -78,7 +78,7 @@ Use the app when interactive exploration and immediate visual review are more im
 
 ## Saving
 
-The app should save through `signalign.saveAlignmentResults`, which exports:
+The app should save through `signalalign.saveAlignmentResults`, which exports:
 
 - aligned signals;
 - affine, fine and total warps;

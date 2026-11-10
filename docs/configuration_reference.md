@@ -6,7 +6,7 @@
 config = signalalign.defaultConfig();
 ```
 
-returns the complete configuration used by `signalign.runTwoStageAlignment`.
+returns the complete configuration used by `signalalign.runTwoStageAlignment`.
 
 The defaults are intended as a stable starting point. Most routine analyses only need:
 

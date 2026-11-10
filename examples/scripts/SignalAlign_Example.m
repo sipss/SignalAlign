@@ -27,18 +27,45 @@
 % is obtained from the package location, so the example does not contain
 % computer-specific absolute paths.
 
+% Locate the repository from this example rather than from an arbitrary
+% SignalAlign installation that may already be on the MATLAB path.
+example_file = mfilename('fullpath');
+assert(~isempty(example_file), ...
+    'Run the complete example script, not an isolated section.');
+
+example_folder = fileparts(example_file);
+project_root = fileparts(fileparts(example_folder));
+
+assert(isfile(fullfile(project_root,'+signalalign','defaultConfig.m')), ...
+    'The example must remain under examples/scripts/ in SignalAlign.');
+
+% Give precedence to the package shipped alongside this example.
+addpath(project_root,'-begin');
 config_function = which('signalalign.defaultConfig');
+assert(strcmpi(char(config_function), ...
+    fullfile(project_root,'+signalalign','defaultConfig.m')), ...
+    'MATLAB resolved a different SignalAlign installation.');
 
-assert( ...
-    ~isempty(config_function), ...
-    ['SignalAlign was not found on the MATLAB path.\n' ...
-     'Add the SignalAlign root folder to the MATLAB path before running ' ...
-     'this example.']);
+% The standalone distribution stores ric.csv under data/. When SignalAlign
+% is embedded in the benchmark, the input is under real_data/data/.
+data_candidates = { ...
+    fullfile(project_root,'data','ric.csv'), ...
+    fullfile(fileparts(fileparts(project_root)), ...
+        'real_data','data','ric.csv')};
 
-package_folder = fileparts(config_function);
-project_root = fileparts(package_folder);
+input_file = '';
+for i = 1:numel(data_candidates)
+    if isfile(data_candidates{i})
+        input_file = data_candidates{i};
+        break
+    end
+end
+assert(~isempty(input_file), ...
+    ['Example data ric.csv were not found in the SignalAlign data folder ' ...
+     'or the benchmark real_data/data folder.']);
 
 fprintf('\nSignalAlign root folder:\n%s\n', project_root);
+fprintf('Example data file:\n%s\n',input_file);
 fprintf('\nSignalAlign function in use:\n');
 which signalalign.runTwoStageAlignment -all
 
@@ -46,10 +73,7 @@ which signalalign.runTwoStageAlignment -all
 
 config = signalalign.defaultConfig();
 
-config.input_file = fullfile( ...
-    project_root, ...
-    'data', ...
-    'ric.csv');
+config.input_file = input_file;
 
 run_timestamp = char(datetime( ...
     'now', ...
