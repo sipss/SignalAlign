@@ -1936,7 +1936,7 @@ Final validation and identity competition:
 <p data-source-line="50" data-source-line-end="51">The key assumption is that the warping function belongs to a low-dimensional polynomial family. Instead of estimating the warp independently at every time point, PTW estimates only a small number of polynomial coefficients.</p>
 <p data-source-line="52" data-source-line-end="53">This has important consequences. The optimization problem remains compact, the estimated warp is intrinsically smooth, and the family of admissible deformations is limited. These properties make PTW stable and interpretable.</p>
 <p data-source-line="54" data-source-line-end="55">From this perspective, the polynomial is not merely a convenient mathematical representation. It is also a structural constraint on the alignment problem.</p>
-<p data-source-line="56" data-source-line-end="57"><img src="file:///c%3A/Users/Luis/Desktop/ALINEAR/NPTW/signal-align/docs/theoretical_background/figure1.png" alt="Parametric Time Warping as constrained optimization" data-omv-local-src="file:///c%3A/Users/Luis/Desktop/ALINEAR/NPTW/signal-align/docs/theoretical_background/figure1.png" loading="lazy" decoding="async" data-omv-max-mb="24"></p>
+<p data-source-line="56" data-source-line-end="57"><img src="../docs/theoretical_background/figure1.png" alt="Parametric Time Warping as constrained optimization" data-omv-local-src="../docs/theoretical_background/figure1.png" loading="lazy" decoding="async" data-omv-max-mb="24"></p>
 <p style="font-size: 0.9em;">
 <strong>Figure 1. Parametric Time Warping as constrained optimization.</strong>
 <em>PTW estimates a small number of polynomial coefficients. The polynomial model provides a compact representation of the warp and constrains the space in which the optimization evolves.</em>
@@ -2006,7 +2006,7 @@ A relatively interpretable deformation model.
 <blockquote>
 <p data-source-line="194" data-source-line-end="195"><strong>NPTW provides local flexibility, but the missing structure must be introduced elsewhere.</strong></p>
 </blockquote>
-<p data-source-line="196" data-source-line-end="197"><img src="file:///c%3A/Users/Luis/Desktop/ALINEAR/NPTW/signal-align/docs/theoretical_background/figure2.png" alt="What is lost when the polynomial model is removed" data-omv-local-src="file:///c%3A/Users/Luis/Desktop/ALINEAR/NPTW/signal-align/docs/theoretical_background/figure2.png" loading="lazy" decoding="async" data-omv-max-mb="24"></p>
+<p data-source-line="196" data-source-line-end="197"><img src="../docs/theoretical_background/figure2.png" alt="What is lost when the polynomial model is removed" data-omv-local-src="../docs/theoretical_background/figure2.png" loading="lazy" decoding="async" data-omv-max-mb="24"></p>
 <p style="font-size: 0.9em;">
 <strong>Figure 2. What is lost when the polynomial model is removed.</strong>
 <em>Removing the polynomial model increases flexibility, but also removes structural properties that were implicitly supplied by the parametric representation.</em>
@@ -2020,7 +2020,7 @@ Should every NPTW candidate be accepted?
 Can a safer initialization rescue a difficult sample?
 </code></pre>
 <p data-source-line="215" data-source-line-end="216">Each question is addressed by a different component of the method.</p>
-<p data-source-line="217" data-source-line-end="218"><img src="file:///c%3A/Users/Luis/Desktop/ALINEAR/NPTW/signal-align/docs/theoretical_background/figure3.png" alt="How SignalAlign recovers the missing structure" data-omv-local-src="file:///c%3A/Users/Luis/Desktop/ALINEAR/NPTW/signal-align/docs/theoretical_background/figure3.png" loading="lazy" decoding="async" data-omv-max-mb="24"></p>
+<p data-source-line="217" data-source-line-end="218"><img src="../docs/theoretical_background/figure3.png" alt="How SignalAlign recovers the missing structure" data-omv-local-src="../docs/theoretical_background/figure3.png" loading="lazy" decoding="async" data-omv-max-mb="24"></p>
 <p style="font-size: 0.9em;">
 <strong>Figure 3. Recovering the structure lost by freeing the warp.</strong>
 <em>Affine initialization, curvature regularization, cohort-wide λ2 selection, geometric safeguards, final validation and identity competition each address a different consequence of replacing a polynomial warp with a non-parametric one.</em>
@@ -2252,7 +2252,7 @@ Identity competition
     ↓
 Final accepted alignment
 </code></pre>
-<p data-source-line="634" data-source-line-end="635"><img src="file:///c%3A/Users/Luis/Desktop/ALINEAR/NPTW/signal-align/docs/theoretical_background/figure4.png" alt="Structured use of NPTW in SignalAlign" data-omv-local-src="file:///c%3A/Users/Luis/Desktop/ALINEAR/NPTW/signal-align/docs/theoretical_background/figure4.png" loading="lazy" decoding="async" data-omv-max-mb="24"></p>
+<p data-source-line="634" data-source-line-end="635"><img src="../docs/theoretical_background/figure4.png" alt="Structured use of NPTW in SignalAlign" data-omv-local-src="../docs/theoretical_background/figure4.png" loading="lazy" decoding="async" data-omv-max-mb="24"></p>
 <p style="font-size: 0.9em;">
 <strong>Figure 4. Structured use of NPTW for chromatographic alignment.</strong>
 <em>The affine prewarp provides the starting basin, cohort-wide λ2 selection controls local flexibility, curvature regularization constrains the non-parametric refinement, geometric safeguards restrict implausible global mappings, and final sample-level decisions determine the accepted alignment.</em>
